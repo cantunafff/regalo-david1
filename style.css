@@ -1,0 +1,370 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    background-image:url("imagenes/hotel/portada.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.contenido{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+h1{
+    font-size:72px;
+    font-weight:300;
+    margin-bottom:15px;
+}
+
+.subtitulo{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.texto{
+    font-size:20px;
+    opacity:.9;
+    margin-bottom:45px;
+}
+
+button{
+    background:white;
+    color:#222;
+    border:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.boarding{
+    min-height:100vh;
+    background:#f7f2ea;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.boarding-card{
+    background:white;
+    width:100%;
+    max-width:750px;
+    border-radius:28px;
+    padding:50px;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+    border:2px solid #d9c7a3;
+}
+
+.etiqueta{
+    letter-spacing:5px;
+    color:#7fa4c4;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.boarding-card h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:52px;
+    margin-bottom:25px;
+}
+
+.linea{
+    height:2px;
+    background:#d9c7a3;
+    margin-bottom:35px;
+}
+
+.datos{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-bottom:40px;
+}
+
+.datos span{
+    display:block;
+    color:#888;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:5px;
+}
+
+.datos strong{
+    font-size:22px;
+    color:#222;
+}
+
+.continuar{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:50px;
+    background:#7fa4c4;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+.continuar:hover{
+    background:#6d94b7;
+    transform:translateY(-2px);
+}
+.ruta-vuelo{
+    color:#7fa4c4;
+    font-size:18px;
+    letter-spacing:3px;
+    margin-top:-15px;
+    margin-bottom:35px;
+}
+.destino{
+    min-height:100vh;
+    background:#f7f2ea;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.destino-contenido{
+    max-width:1000px;
+    width:100%;
+    text-align:center;
+}
+
+.destino h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:58px;
+    margin:20px 0 10px;
+}
+
+.ubicacion{
+    color:#7fa4c4;
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.destino img{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+    margin-bottom:40px;
+}
+
+.descubrir{
+    background:#7fa4c4;
+    color:white;
+    border:none;
+    padding:18px 45px;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.descubrir:hover{
+    transform:scale(1.05);
+    background:#6d94b7;
+}
+.hotel-galeria{
+    min-height:100vh;
+    background:#faf8f5;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.hotel-galeria h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:55px;
+    margin-bottom:40px;
+}
+
+.galeria{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.galeria img{
+    width:800px;
+    max-width:90vw;
+    height:auto;
+    object-fit:contain;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+
+
+#descripcionHotel{
+    margin-top:30px;
+    color:#666;
+    font-size:20px;
+}
+.rutas{
+    min-height:100vh;
+    background:#f7f2ea;
+    padding:100px 20px;
+    text-align:center;
+}
+
+.rutas h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:58px;
+    margin-bottom:60px;
+}
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.tarjeta{
+    background:white;
+    width:420px;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-10px);
+}
+
+.tarjeta img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.tarjeta h3{
+    font-family:'Cormorant Garamond', serif;
+    font-size:34px;
+    margin:25px 20px 10px;
+}
+
+.tarjeta p{
+    color:#666;
+    padding:0 25px 30px;
+    line-height:1.6;
+}
+.subrutas{
+    color:#666;
+    font-size:20px;
+    margin-bottom:50px;
+}
+.final{
+    min-height:100vh;
+    background:#f7f2ea;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.final h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:60px;
+    margin:25px 0;
+}
+
+.checklist{
+    margin:40px 0;
+}
+
+.checklist p{
+    font-size:22px;
+    margin:18px 0;
+}
+
+.final h3{
+    margin-top:20px;
+    font-weight:400;
+    color:#7fa4c4;
+}
+
+.volver{
+    margin-top:50px;
+    background:#7fa4c4;
+    color:white;
+    border:none;
+    padding:18px 45px;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.volver:hover{
+    transform:scale(1.05);
+}
+.elegir-ruta{
+    background:#7fa4c4;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:17px;
+    margin:25px 0 30px;
+    transition:.3s;
+}
+
+.elegir-ruta:hover{
+    transform:scale(1.05);
+    background:#6c95b8;
+}
+.foto-final{
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 20px;
+    margin: 30px 0;
+    object-fit: cover;
+}
